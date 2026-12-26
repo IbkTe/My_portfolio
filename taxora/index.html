@@ -4,6 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Taxora | Damilola Tolufashe</title>
+  <meta name="description" content="A desktop landing page for a crypto-tax service, completed as a one-day design challenge." />
+  <link rel="canonical" href="https://damilola.com.ng/taxora/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://damilola.com.ng/taxora/" />
+  <meta property="og:title" content="Taxora: a crypto-tax website designed in one day" />
+  <meta property="og:description" content="A desktop landing page for a crypto-tax service, completed as a one-day design challenge." />
+  <meta property="og:image" content="https://damilola.com.ng/taxora/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- favicon -->
   <link rel="icon" type="image/png" href="../favicon/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg" />
@@ -37,6 +47,24 @@
       nav ul li:last-child a { padding: 8px 14px !important; }
     }
   </style>
+  <style>
+    /* the header stays in view, and phones get a menu with every link */
+    html { scroll-padding-top: 74px; }
+    nav .nav-phone { display: none; }
+    nav a.is-current { color: #c8863a !important; }
+    @media (max-width: 640px) {
+      html { scroll-padding-top: 66px; }
+      nav ul { display: none !important; }
+      nav .nav-phone { display: block; }
+      nav .nav-phone summary { list-style: none; cursor: pointer; font-size: 14px; font-weight: 600; padding: 10px 18px; background: #14120f; color: #faf8f5; border-radius: 8px; }
+      nav .nav-phone summary::-webkit-details-marker { display: none; }
+      nav .nav-phone summary:focus-visible { outline: 2px solid #c8863a; outline-offset: 3px; }
+      nav .nav-phone div { position: absolute; left: 0; right: 0; top: 100%; background: #faf8f5; border-bottom: 1px solid #e4dfd7; box-shadow: 0 18px 34px rgba(15,14,13,.12); padding: 6px 16px 14px; }
+      nav .nav-phone a { display: block; padding: 14px 0; font-size: 16px; font-weight: 500; color: #14120f; text-decoration: none; border-bottom: 1px solid #e4dfd7; }
+      nav .nav-phone a:last-child { border-bottom: 0; }
+    }
+  </style>
+  <link rel="stylesheet" href="../css/motion.css" />
 </head>
 <body>
 
@@ -50,8 +78,21 @@
         <li><a class="ps1" href="../index.html#work" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Work</a></li>
         <li class="nav-extra"><a class="ps2" href="../index.html#about" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">About</a></li>
         <li class="nav-extra"><a class="ps3" href="../index.html#experience" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Experience</a></li>
+        <li class="nav-extra"><a class="ps3" href="../index.html#certificates" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Certificates</a></li>
+        <li class="nav-extra"><a class="ps3" href="../Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">CV</a></li>
         <li><a class="ps4" href="../index.html#contact" style="font-size:13px; font-weight:600; color:#faf8f5; background:#14120f; padding:10px 20px; border-radius:8px; text-decoration:none;">Contact</a></li>
       </ul>
+      <details class="nav-phone">
+        <summary>Menu</summary>
+        <div>
+          <a href="../index.html#work">Work</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="../Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
     </div>
   </nav>
 
@@ -104,8 +145,7 @@
 
   <div style="max-width:720px; margin:0 auto 56px; padding:0 clamp(20px,4vw,48px);">
     <a class="pf-case" href="portfolio_landing_page.html">
-      <!--<img src="img/Toxora.jpg" alt="Taxora crypto-tax platform website design" style="height:clamp(320px,44vh,480px); object-fit:cover; object-position:top;" />-->
-      <img src="https://pub-db93d8d81d4143edada776616c5d081b.r2.dev/taxora/Toxora.jpg" alt="Taxora crypto-tax platform website design" style="height:clamp(320px,44vh,480px); object-fit:cover; object-position:top;" />
+      <img src="img/full-page.jpg" alt="Taxora crypto-tax platform website design" style="height:clamp(320px,44vh,480px); object-fit:cover; object-position:top;" />
       
       <span class="pf-case__meta">
         <span class="pf-case__label">Desktop landing page &middot; full length</span>
@@ -117,7 +157,7 @@
   <main style="max-width:1360px; margin:0 auto; padding:0 clamp(20px,4vw,48px);">
     <section style="margin-bottom:36px;">
       <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 18px;">Outcome</h2>
-      <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0;">A complete conversion-focused desktop landing-page concept delivered within the one-day assessment timeline. It was not launched.</p>
+      <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0;">A complete conversion-focused desktop landing-page concept delivered within the one-day assessment timeline. It was not launched. The names, figures, reviews and logos in the design are sample content.</p>
     </section>
 
     <section style="margin-bottom:48px;">
@@ -151,5 +191,15 @@
 
 
   <script src="js/main.js"></script>
+<script>
+(function () {
+  var menu = document.querySelector('.nav-phone');
+  if (!menu) return;
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu.open = false; });
+})();
+</script>
+<script src="../js/motion.js"></script>
 </body>
 </html>

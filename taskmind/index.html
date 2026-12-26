@@ -4,6 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Taskmind | Damilola Tolufashe</title>
+  <meta name="description" content="A mobile app that turns what you say into tasks and reminders. Three interviews, 12 screens, tested with three people." />
+  <link rel="canonical" href="https://damilola.com.ng/taskmind/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://damilola.com.ng/taskmind/" />
+  <meta property="og:title" content="Taskmind: say it, and it becomes a task" />
+  <meta property="og:description" content="A mobile app that turns what you say into tasks and reminders. Three interviews, 12 screens, tested with three people." />
+  <meta property="og:image" content="https://damilola.com.ng/taskmind/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- favicon -->
   <link rel="icon" type="image/png" href="../favicon/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg" />
@@ -37,6 +47,50 @@
       nav ul li:last-child a { padding: 8px 14px !important; }
     }
   </style>
+  <style>
+    /* the header stays in view, and phones get a menu with every link */
+    html { scroll-padding-top: 74px; }
+    nav .nav-phone { display: none; }
+    nav a.is-current { color: #c8863a !important; }
+    @media (max-width: 640px) {
+      html { scroll-padding-top: 66px; }
+      nav ul { display: none !important; }
+      nav .nav-phone { display: block; }
+      nav .nav-phone summary { list-style: none; cursor: pointer; font-size: 14px; font-weight: 600; padding: 10px 18px; background: #14120f; color: #faf8f5; border-radius: 8px; }
+      nav .nav-phone summary::-webkit-details-marker { display: none; }
+      nav .nav-phone summary:focus-visible { outline: 2px solid #c8863a; outline-offset: 3px; }
+      nav .nav-phone div { position: absolute; left: 0; right: 0; top: 100%; background: #faf8f5; border-bottom: 1px solid #e4dfd7; box-shadow: 0 18px 34px rgba(15,14,13,.12); padding: 6px 16px 14px; }
+      nav .nav-phone a { display: block; padding: 14px 0; font-size: 16px; font-weight: 500; color: #14120f; text-decoration: none; border-bottom: 1px solid #e4dfd7; }
+      nav .nav-phone a:last-child { border-bottom: 0; }
+    }
+  </style>
+  <style>
+    .cs-link { display:inline-flex; align-items:center; gap:8px; padding:12px 20px; border:1.5px solid #14120f; border-radius:8px; font-size:14px; font-weight:600; color:#14120f; text-decoration:none; transition:background .2s, color .2s; }
+    .cs-link:hover { background:#14120f; color:#faf8f5; }
+    .cs-link:focus-visible, nav a:focus-visible { outline:2px solid #c8863a; outline-offset:3px; }
+    .tm-phone { margin:0; }
+    .tm-phone img { width:100%; height:auto; display:block; border:7px solid #23262e; border-radius:34px; background:#0f131c; }
+    .tm-phone figcaption { font-size:14px; color:#3a3632; margin-top:12px; text-align:center; }
+    .tm-split { display:grid; grid-template-columns:1fr 1.1fr; gap:clamp(32px,6vw,88px); align-items:center; padding:clamp(56px,8vw,96px) 0 0; }
+    .tm-pair { display:grid; grid-template-columns:1fr 1fr; gap:clamp(14px,2.4vw,28px); max-width:560px; width:100%; justify-self:end; }
+    .tm-flip > div:first-child { order:2; }
+    .tm-flip .tm-pair { justify-self:start; }
+    .tm-block { padding:clamp(56px,8vw,96px) 0 0; }
+    .tm-row { display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(16px,2.6vw,36px); margin-top:36px; }
+    .tm-three { grid-template-columns:repeat(3,minmax(0,280px)); }
+    .tm-table { width:100%; max-width:920px; border-collapse:collapse; margin-top:28px; font-size:15.5px; line-height:1.6; color:#3a3632; }
+    .tm-table th { text-align:left; font-size:14px; color:#14120f; padding:0 24px 12px 0; border-bottom:1px solid #14120f; }
+    .tm-table td { width:50%; vertical-align:top; padding:16px 24px 16px 0; border-bottom:1px solid #e4dfd7; }
+    @media (max-width: 820px) {
+      .tm-split { grid-template-columns:1fr; }
+      .tm-flip > div:first-child { order:0; }
+      .tm-pair { justify-self:start; }
+      .tm-row { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; margin-inline:-20px; padding:0 20px 14px; }
+      .tm-row .tm-phone { flex:0 0 min(62vw,250px); scroll-snap-align:center; }
+      .tm-phone img { border-width:5px; border-radius:26px; }
+    }
+  </style>
+  <link rel="stylesheet" href="../css/motion.css" />
 </head>
 <body>
 
@@ -50,102 +104,100 @@
         <li><a class="ps1" href="../index.html#work" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Work</a></li>
         <li class="nav-extra"><a class="ps2" href="../index.html#about" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">About</a></li>
         <li class="nav-extra"><a class="ps3" href="../index.html#experience" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Experience</a></li>
+        <li class="nav-extra"><a class="ps3" href="../index.html#certificates" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Certificates</a></li>
+        <li class="nav-extra"><a class="ps3" href="../Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">CV</a></li>
         <li><a class="ps4" href="../index.html#contact" style="font-size:13px; font-weight:600; color:#faf8f5; background:#14120f; padding:10px 20px; border-radius:8px; text-decoration:none;">Contact</a></li>
       </ul>
+      <details class="nav-phone">
+        <summary>Menu</summary>
+        <div>
+          <a href="../index.html#work">Work</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="../Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
     </div>
   </nav>
 
-  <main style="max-width:1360px; margin:0 auto; padding:clamp(20px,4vw,48px);">
-    <a class="ps5" href="../index.html#work" style="display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:#7a736a; text-decoration:none; margin-top:40px;">← Back to work</a>
-
-    <header style="margin:28px 0 44px;">
-      <p style="font-family:'DM Mono',monospace; font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#fff; background:#c8863a; display:inline-block; padding:5px 12px; border-radius:4px; margin:0 0 18px;">In progress, not launched</p>
-      <h1 style="font-family:'Playfair Display',serif; font-size:clamp(30px,4.2vw,48px); font-weight:700; line-height:1.12; margin:0 0 20px;">Turning spoken thoughts into organised action</h1>
-      <p style="font-size:17px; color:#3a3632; line-height:1.75; max-width:none; margin:0 0 32px;">Taskmind lets users speak naturally and uses AI to identify tasks, dates, priorities, reminders and calendar events.</p>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:20px; padding:24px; background:#f0ede8; border:1px solid #e4dfd7; border-radius:14px;">
-        <div><p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0 0 5px;">Role</p><p style="font-size:14px; font-weight:600; margin:0;">Sole Product Designer</p></div>
-        <div><p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0 0 5px;">Platform</p><p style="font-size:14px; font-weight:600; margin:0;">Mobile</p></div>
-        <div><p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0 0 5px;">Type</p><p style="font-size:14px; font-weight:600; margin:0;">Self-initiated exploration</p></div>
-        <div><p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0 0 5px;">Status</p><p style="font-size:14px; font-weight:600; margin:0;">In progress</p></div>
+  <main id="case" style="max-width:1360px; margin:0 auto; padding:0 clamp(20px,4vw,48px);">
+    <a class="ps5" href="../index.html#work" style="display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:#6b645b; text-decoration:none; margin-top:40px;">Back to work</a>
+    <header style="margin:28px 0 40px; max-width:880px;">
+      <p style="font-family:'DM Mono',monospace; font-size:11px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:#a5691f; margin:0 0 18px;">Taskmind  ·  Mobile app · Personal project</p>
+      <h1 style="font-family:'Playfair Display',serif; font-size:clamp(30px,4.2vw,48px); font-weight:700; line-height:1.12; margin:0 0 20px;">Say it, and it becomes a task</h1>
+      <p style="font-size:17px; color:#3a3632; line-height:1.75; margin:0 0 24px; max-width:72ch;">Taskmind is a mobile app that turns what you say out loud into tasks and reminders. I started it from one home screen, spoke to people about how they really keep track of things, and redesigned it around what they told me.</p>
+      <dl style="display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:20px; padding:24px; background:#f0ede8; border:1px solid #e4dfd7; border-radius:14px; margin:0 0 24px;"><div><dt style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#6b645b; margin:0 0 5px;">Type</dt><dd style="font-size:14px; font-weight:600; margin:0;">Personal project</dd></div><div><dt style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#6b645b; margin:0 0 5px;">Date</dt><dd style="font-size:14px; font-weight:600; margin:0;">November 2026</dd></div><div><dt style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#6b645b; margin:0 0 5px;">My part</dt><dd style="font-size:14px; font-weight:600; margin:0;">Interviews, design decisions, testing</dd></div><div><dt style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#6b645b; margin:0 0 5px;">Status</dt><dd style="font-size:14px; font-weight:600; margin:0;">Clickable prototype, not launched</dd></div></dl>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a class="cs-link" href="https://www.figma.com/proto/kd0bwHUUZScGqquo9ym3t9/Portfolio-Compiling?node-id=2150-5&amp;starting-point-node-id=2150-5" target="_blank" rel="noopener noreferrer">Try the prototype</a>
+        <a class="cs-link" href="https://www.figma.com/design/kd0bwHUUZScGqquo9ym3t9/Portfolio-Compiling?node-id=177-38009" target="_blank" rel="noopener noreferrer">Open in Figma</a>
       </div>
     </header>
-
-    <section style="margin-bottom:36px;">
-      <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 18px;">Problem</h2>
-      <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0;">People often think faster than they can type. Ideas, commitments and reminders get captured as unstructured thoughts and forgotten before they are organised.</p>
-    </section>
-
-    <section style="margin-bottom:36px;">
-      <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 20px;">Solution</h2>
-      <div style="padding:24px; background:#14120f; border-radius:14px; margin-bottom:8px;">
-        <p style="font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:#2e8bff; margin:0 0 10px;">Input</p>
-        <p style="font-size:15px; color:#faf8f5; line-height:1.6; margin:0 0 18px;">"Remind me to send the invoice tomorrow morning and schedule a meeting with Tobi next week."</p>
-        <p style="font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:#2e8bff; margin:0 0 10px;">Structured output</p>
-        <p style="font-size:15px; color:#faf8f5; line-height:1.6; margin:0;">"Send invoice: tomorrow morning" &amp; "Schedule meeting with Tobi: next week"</p>
-      </div>
-    </section>
-
-    <section style="margin-bottom:36px;">
-      <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 18px;">Core features</h2>
-      <div style="display:flex; flex-wrap:wrap; gap:10px;">
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Voice capture</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Live transcription</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">AI processing</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Smart task breakdown</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Editable task review</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Calendar integration</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Smart prioritisation</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Notifications &amp; reminders</span>
-        <span style="font-size:13px; color:#3a3632; background:#f0ede8; border:1px solid #e4dfd7; border-radius:20px; padding:8px 16px;">Deadline alerts</span>
-      </div>
-    </section>
-
-    <section style="margin-bottom:36px;">
-      <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 18px;">Target users</h2>
-      <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0;">Freelancers, students, creatives, busy professionals, founders.</p>
-    </section>
-
-    <section style="margin-bottom:36px;">
-      <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 18px;">UX considerations</h2>
-      <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0;">Recording states, live transcription, pause and resume, microphone permissions, noise feedback, transparent AI-processing states, editing before confirmation, failed processing, lost connection, and retry states.</p>
-    </section>
-
-    <section style="margin-bottom:36px;">
-      <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 18px;">Primary flow</h2>
-      <p style="font-size:14.5px; color:#3a3632; line-height:2; margin:0; font-family:'DM Mono',monospace;">Splash → Onboarding → Permission setup → Authentication → Home → Voice recording → AI processing → Review generated tasks → Edit or confirm → Task dashboard</p>
-    </section>
-
-    <section style="margin-bottom:16px;">
-      <h2 style="font-family:'Playfair Display',serif; font-size:26px; font-weight:700; margin:0 0 8px;">Visual direction</h2>
-      <p style="font-size:15px; color:#3a3632; line-height:1.7; margin:0 0 18px;">Deep charcoal, electric blue, white accents.</p>
-      <div style="display:flex; gap:14px; margin-bottom:20px;">
-        <div style="width:56px; height:56px; border-radius:10px; background:#14120f; border:1px solid #e4dfd7;"></div>
-        <div style="width:56px; height:56px; border-radius:10px; background:#2e8bff; border:1px solid #e4dfd7;"></div>
-        <div style="width:56px; height:56px; border-radius:10px; background:#fff; border:1px solid #e4dfd7;"></div>
-      </div>
+    <section aria-label="At a glance" style="padding:0 0 48px;">
+      <h2 style="font-family:'Playfair Display',serif; font-size:24px; font-weight:700; line-height:1.2; margin:0 0 20px;">At a glance</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:24px 40px;"><div style="border-top:1px solid #14120f; padding-top:16px;"><h3 style="font-size:15px; font-weight:700; margin:0 0 8px;">The problem</h3><p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0;">Saying a task out loud is quick. Checking a list of everything the app thinks you said is not, and that check is where the time goes.</p></div><div style="border-top:1px solid #14120f; padding-top:16px;"><h3 style="font-size:15px; font-weight:700; margin:0 0 8px;">What I did</h3><p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0;">Interviewed three people about how they keep track of tasks, changed the design to match, then tested a clickable prototype with three people.</p></div><div style="border-top:1px solid #14120f; padding-top:16px;"><h3 style="font-size:15px; font-weight:700; margin:0 0 8px;">The result</h3><p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0;">A 12-screen prototype where clear tasks save straight away and only unclear ones ask a question.</p></div></div>
     </section>
   </main>
 
-  <div style="max-width:1360px; margin:0 auto 56px; padding:0 clamp(20px,4vw,48px); display:flex; justify-content:center;">
-    <a class="pf-case" href="portfolio_landing_page.html" style="max-width:400px; width:100%;">
-      <!--<img src="img/taskmind.jpg" alt="Taskmind AI productivity mobile app screen" style="border-radius:20px;" />-->
-      <img src="https://pub-db93d8d81d4143edada776616c5d081b.r2.dev/Taskmind/taskmind.jpg" alt="Taskmind AI productivity mobile app screen" style="border-radius:20px;" />
-
-      <span class="pf-case__meta">
-        <span class="pf-case__label">Mobile concept</span>
-        <span class="pf-case__go">View design <i aria-hidden="true">&#8594;</i></span>
-      </span>
-    </a>
-  </div>
+  <div style="max-width:1440px; margin:0 auto;"><img src="img/cover.jpg" width="1440" height="980" alt="Taskmind cover: the Today screen, the screen that asks about one unclear task, and the speaking screen." style="width:100%; height:auto; display:block;" /></div>
 
   <main style="max-width:1360px; margin:0 auto; padding:0 clamp(20px,4vw,48px);">
-    <section style="margin-bottom:48px;">
-      <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0;">This project is unfinished. It has not launched, and no user research, testing or outcomes have taken place yet.</p>
+    <section class="tm-split">
+      <div>
+        <h2 style="font-family:'Playfair Display',serif; font-size:clamp(24px,2.6vw,32px); font-weight:700; line-height:1.2; margin:0 0 12px;">Finished tasks were in the way</h2>
+        <p style="font-size:16px; color:#3a3632; line-height:1.75; margin:0; max-width:64ch;">All three people I interviewed wanted unfinished tasks at the top. Once something was ticked off, they had no more use for it on the main list.</p>
+        <p style="font-size:16px; color:#3a3632; line-height:1.75; margin:0; max-width:64ch; margin-top:14px;">So Today lists what is left to do, and finished tasks fold into one row at the bottom. The suggestion card from my first version is gone too, so the screen is only about real tasks.</p>
+      </div>
+      <div class="tm-pair"><figure class="tm-phone"><img src="img/first.jpg" width="640" height="1386" alt="My first home screen, with a suggestion card between the tasks and the upcoming list" loading=lazy decoding="async" /><figcaption>First version</figcaption></figure><figure class="tm-phone"><img src="img/today.jpg" width="640" height="1385" alt="The Today screen, with unfinished tasks first and a single Done today row" loading=lazy decoding="async" /><figcaption>After the interviews</figcaption></figure></div>
+    </section>
+
+    <section class="tm-split tm-flip">
+      <div>
+        <h2 style="font-family:'Playfair Display',serif; font-size:clamp(24px,2.6vw,32px); font-weight:700; line-height:1.2; margin:0 0 12px;">Only ask about what is unclear</h2>
+        <p style="font-size:16px; color:#3a3632; line-height:1.75; margin:0; max-width:64ch;">All three people only wanted to check the tasks the app was unsure about, not every task it heard.</p>
+        <p style="font-size:16px; color:#3a3632; line-height:1.75; margin:0; max-width:64ch; margin-top:14px;">Now “send the invoice tomorrow morning” saves straight away. “A meeting next week” has no day, so the app asks one question and offers the days as buttons. Everything can be undone.</p>
+      </div>
+      <div class="tm-pair"><figure class="tm-phone"><img src="img/check.jpg" width="640" height="1385" alt="Two tasks added and one to check: which day next week is the meeting with Tobi?" loading=lazy decoding="async" /><figcaption>One question, one tap</figcaption></figure><figure class="tm-phone"><img src="img/options.jpg" width="640" height="1385" alt="A sheet with the day, time and reminder for the meeting" loading=lazy decoding="async" /><figcaption>More options, only if needed</figcaption></figure></div>
+    </section>
+
+    <section class="tm-block">
+      <h2 style="font-family:'Playfair Display',serif; font-size:clamp(24px,2.6vw,32px); font-weight:700; line-height:1.2; margin:0 0 12px;">From speaking to done</h2>
+      <p style="font-size:16px; color:#3a3632; line-height:1.75; margin:0; max-width:64ch;">Words appear as you say them and tasks are picked out along the way. If the network drops, the recording stays on the phone and turns into tasks later.</p>
+      <div class="say">
+        <p class="say__line"><span>Remind</span> <span>me</span> <span>to</span> <span><b>send</b></span> <span><b>the</b></span> <span><b>invoice</b></span> <span><b>to</b></span> <span><b>Tobi</b></span> <span><b>tomorrow</b></span> <span data-task="1"><b>morning,</b></span> <span>and</span> <span>set</span> <span>up</span> <span><b>a</b></span> <span><b>meeting</b></span> <span><b>with</b></span> <span><b>him</b></span> <span><b>next</b></span> <span data-task="2"><b>week.</b></span> <span>Oh,</span> <span>and</span> <span><b>buy</b></span> <span><b>data</b></span> <span><b>by</b></span> <span data-task="3"><b>Saturday.</b></span></p>
+        <ul class="say__tasks">
+          <li>Send invoice to Tobi<small>Tomorrow morning</small></li>
+          <li class="ask">Meeting with Tobi<small>Which day next week?</small></li>
+          <li>Buy data<small>By Saturday</small></li>
+        </ul>
+        <button class="say__again" type="button" hidden>Play again</button>
+      </div>
+      <div class="tm-row"><figure class="tm-phone"><img src="img/speaking.jpg" width="640" height="1385" alt="Speaking screen with live words and the three tasks picked up so far" loading=lazy decoding="async" /><figcaption>Speak</figcaption></figure><figure class="tm-phone"><img src="img/added.jpg" width="640" height="1385" alt="Today screen with three new tasks and an undo option" loading=lazy decoding="async" /><figcaption>Added, with undo</figcaption></figure><figure class="tm-phone"><img src="img/offline.jpg" width="640" height="1385" alt="No connection screen with the recording saved and waiting" loading=lazy decoding="async" /><figcaption>No network</figcaption></figure><figure class="tm-phone"><img src="img/reminder.jpg" width="640" height="1385" alt="Lock screen reminder to send the invoice to Tobi" loading=lazy decoding="async" /><figcaption>The reminder</figcaption></figure></div>
+    </section>
+
+    <section class="tm-block">
+      <h2 style="font-family:'Playfair Display',serif; font-size:clamp(24px,2.6vw,32px); font-weight:700; line-height:1.2; margin:0 0 12px;">What testing changed</h2>
+      <p style="font-size:16px; color:#3a3632; line-height:1.75; margin:0; max-width:64ch;">Three people tried the first clickable version. Their names stay private.</p>
+      <table class="tm-table">
+        <thead><tr><th scope="col">What happened</th><th scope="col">What I changed</th></tr></thead>
+        <tbody>
+          <tr><td>One person understood the app and got through it.</td><td>Kept the main path as it was.</td></tr>
+          <tr><td>One found it too wordy and cramped, and hesitated.</td><td>Cut the words on every screen and gave the check screen more space.</td></tr>
+          <tr><td>One felt the prototype was not complete enough.</td><td>Added six more screens, including Upcoming, Calendar and task details.</td></tr>
+        </tbody>
+      </table>
+      <div class="tm-row tm-three"><figure class="tm-phone"><img src="img/upcoming.jpg" width="640" height="1385" alt="Upcoming screen with tasks grouped by day" loading=lazy decoding="async" /><figcaption>Upcoming</figcaption></figure><figure class="tm-phone"><img src="img/calendar.jpg" width="640" height="1385" alt="Calendar screen with planned and due tasks for one day" loading=lazy decoding="async" /><figcaption>Calendar</figcaption></figure><figure class="tm-phone"><img src="img/details.jpg" width="640" height="1385" alt="Task details with date, reminder, priority, notes and the original recording" loading=lazy decoding="async" /><figcaption>Task details</figcaption></figure></div>
+    </section>
+
+    <section class="tm-block" style="margin-bottom:56px;">
+      <h2 style="font-family:'Playfair Display',serif; font-size:clamp(24px,2.6vw,32px); font-weight:700; line-height:1.2; margin:0 0 12px;">What I would do next</h2>
+      <p style="font-size:16px; color:#3a3632; line-height:1.75; margin:0; max-width:64ch;">Test the full 12 screens, then check how well the idea holds up with noisy recordings, different accents and people who mix languages. The interviews and the test each had three people, so these findings point in a direction. They are not proof.</p>
     </section>
 
     <a class="ps6" href="../taxora/index.html" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:28px 0; border-top:1px solid #e4dfd7; text-decoration:none; color:inherit; margin-bottom:40px;">
-      <span style="font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a;">Next project</span>
-      <span style="font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:#14120f;">Taxora →</span>
+      <span style="font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#6b645b;">Next project</span>
+      <span style="font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:#14120f;">Taxora</span>
     </a>
   </main>
 
@@ -169,5 +221,15 @@
 
 
   <script src="js/main.js"></script>
+<script>
+(function () {
+  var menu = document.querySelector('.nav-phone');
+  if (!menu) return;
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu.open = false; });
+})();
+</script>
+<script src="../js/motion.js"></script>
 </body>
 </html>

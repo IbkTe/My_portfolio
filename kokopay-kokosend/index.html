@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kokopay &amp; Kokosend | Damilola Tolufashe</title>
+  <link rel="canonical" href="https://damilola.com.ng/kokopay-kokosend/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://damilola.com.ng/kokopay-kokosend/" />
+  <meta property="og:title" content="Kokopay &amp; Kokosend: two fintech websites, one shared system" />
+  <meta property="og:description" content="11 screens in light and dark mode, about five days per site. Both are live." />
+  <meta property="og:image" content="https://damilola.com.ng/kokopay-kokosend/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="description" content="Two fintech websites built on one shared system" />
   <link rel="icon" type="image/png" href="../favicon/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg" />
@@ -25,7 +34,7 @@
     .cs-link:focus-visible, .cs-small:focus-visible, nav a:focus-visible { outline:2px solid #c8863a; outline-offset:3px; }
     .cs-small { font-size:14px; font-weight:600; color:#14120f; text-decoration:none; border-bottom:1.5px solid #c8863a; padding-bottom:2px; }
     .cs-small:hover { color:#c8863a; }
-    @media (max-width: 720px) { .cs-boards { margin:0 -4px; } .cs-boards img:first-child, .cs-boards img:last-child { border-radius:0; } }
+    @media (max-width: 720px) { .cs-boards img:first-child, .cs-boards img:last-child { border-radius:0; } }
   </style>
 
   <style>
@@ -41,7 +50,7 @@
   </style>
 
   <style>
-    .cs-hint { display: none; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #7a736a; margin: 0 0 12px; }
+    .cs-hint { display: none; padding: 0 20px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #7a736a; margin: 0 0 12px; }
     .cs-zoom { position: fixed; inset: 0; z-index: 2000; background: rgba(20,18,15,.96); overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
     .cs-zoom img { display: block; width: 1440px; max-width: none; height: auto; }
     .cs-zoom-close { position: fixed; top: 12px; right: 12px; z-index: 2001; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #faf8f5; color: #14120f; font: 600 22px/1 'DM Sans', sans-serif; cursor: pointer; box-shadow: 0 4px 16px rgba(0,0,0,.3); }
@@ -50,6 +59,24 @@
       .cs-boards img { cursor: zoom-in; }
     }
   </style>
+  <style>
+    /* the header stays in view, and phones get a menu with every link */
+    html { scroll-padding-top: 74px; }
+    nav .nav-phone { display: none; }
+    nav a.is-current { color: #c8863a !important; }
+    @media (max-width: 640px) {
+      html { scroll-padding-top: 66px; }
+      nav ul { display: none !important; }
+      nav .nav-phone { display: block; }
+      nav .nav-phone summary { list-style: none; cursor: pointer; font-size: 14px; font-weight: 600; padding: 10px 18px; background: #14120f; color: #faf8f5; border-radius: 8px; }
+      nav .nav-phone summary::-webkit-details-marker { display: none; }
+      nav .nav-phone summary:focus-visible { outline: 2px solid #c8863a; outline-offset: 3px; }
+      nav .nav-phone div { position: absolute; left: 0; right: 0; top: 100%; background: #faf8f5; border-bottom: 1px solid #e4dfd7; box-shadow: 0 18px 34px rgba(15,14,13,.12); padding: 6px 16px 14px; }
+      nav .nav-phone a { display: block; padding: 14px 0; font-size: 16px; font-weight: 500; color: #14120f; text-decoration: none; border-bottom: 1px solid #e4dfd7; }
+      nav .nav-phone a:last-child { border-bottom: 0; }
+    }
+  </style>
+  <link rel="stylesheet" href="../css/motion.css" />
 </head>
 <body>
 <a href="#case" style="position:absolute; left:-9999px; top:0;">Skip to case study</a>
@@ -62,8 +89,21 @@
         <li><a class="ps1" href="../index.html#work" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Work</a></li>
         <li class="nav-extra"><a class="ps2" href="../index.html#about" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">About</a></li>
         <li class="nav-extra"><a class="ps3" href="../index.html#experience" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Experience</a></li>
+        <li class="nav-extra"><a class="ps3" href="../index.html#certificates" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">Certificates</a></li>
+        <li class="nav-extra"><a class="ps3" href="../Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener" style="font-size:14px; font-weight:500; color:#3a3632; text-decoration:none;">CV</a></li>
         <li><a class="ps4" href="../index.html#contact" style="font-size:13px; font-weight:600; color:#faf8f5; background:#14120f; padding:10px 20px; border-radius:8px; text-decoration:none;">Contact</a></li>
       </ul>
+      <details class="nav-phone">
+        <summary>Menu</summary>
+        <div>
+          <a href="../index.html#work">Work</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="../Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </details>
     </div>
   </nav>
   <main id="case" style="max-width:1360px; margin:0 auto; padding:0 clamp(20px,4vw,48px);">
@@ -85,6 +125,24 @@
       </div>
     </header>
   </main>
+
+  <section aria-label="At a glance" style="max-width:1360px; margin:0 auto; padding:0 clamp(20px,4vw,48px) 44px;">
+    <h2 style="font-family:'Playfair Display',serif; font-size:24px; font-weight:700; line-height:1.2; margin:0 0 20px;">At a glance</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:24px 40px;">
+      <div style="border-top:1px solid #14120f; padding-top:16px;">
+        <h3 style="font-size:15px; font-weight:700; margin:0 0 8px;">The problem</h3>
+        <p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0;">Before downloading a money app, people want to know what it does, what it costs and whether it is safe. Two sites had to answer that above the fold, in about five days each.</p>
+      </div>
+      <div style="border-top:1px solid #14120f; padding-top:16px;">
+        <h3 style="font-size:15px; font-weight:700; margin:0 0 8px;">What I did</h3>
+        <p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0;">Put the product in each hero, showed rates, fees and security on the page, and designed one reusable set of sections that works for both brands in light and dark mode.</p>
+      </div>
+      <div style="border-top:1px solid #14120f; padding-top:16px;">
+        <h3 style="font-size:15px; font-weight:700; margin:0 0 8px;">The result</h3>
+        <p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0;">11 screens across two websites. The client approved both redesigns and both are live.</p>
+      </div>
+    </div>
+  </section>
 
   <p class="cs-hint">Tap any board to see it full size</p>
     <section class="cs-boards" aria-label="Case study">
@@ -168,5 +226,15 @@
   });
 })();
 </script>
+<script>
+(function () {
+  var menu = document.querySelector('.nav-phone');
+  if (!menu) return;
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu.open = false; });
+})();
+</script>
+<script src="../js/motion.js"></script>
 </body>
 </html>

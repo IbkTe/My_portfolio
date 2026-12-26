@@ -4,7 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Damilola Tolufashe | Product Designer &amp; Front-End Developer</title>
-  <meta name="description" content="Damilola Tolufashe is a Product Designer and Front-End Developer with six years of experience designing and building web and mobile products." />
+  <link rel="canonical" href="https://damilola.com.ng/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://damilola.com.ng/" />
+  <meta property="og:title" content="Damilola Tolufashe | Product Designer &amp; Front-End Developer" />
+  <meta property="og:description" content="I design and build web and mobile products: salon software, lending, fintech and company websites." />
+  <meta property="og:image" content="https://damilola.com.ng/img/share-home.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="description" content="Damilola Tolufashe is a Product Designer and Front-End Developer with four years of experience designing and building web and mobile products." />
   <!-- favicon -->
   <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
@@ -40,13 +49,47 @@
       nav ul li:last-child a { padding: 8px 14px !important; }
     }
   </style>
+  <style>
+    /* the header stays in view, and phones get a menu with every link */
+    html { scroll-padding-top: 74px; }
+    nav .nav-phone { display: none; }
+    nav a.is-current { color: #c8863a !important; }
+    @media (max-width: 640px) {
+      html { scroll-padding-top: 66px; }
+      nav ul { display: none !important; }
+      nav .nav-phone { display: block; }
+      nav .nav-phone summary { list-style: none; cursor: pointer; font-size: 14px; font-weight: 600; padding: 10px 18px; background: #14120f; color: #faf8f5; border-radius: 8px; }
+      nav .nav-phone summary::-webkit-details-marker { display: none; }
+      nav .nav-phone summary:focus-visible { outline: 2px solid #c8863a; outline-offset: 3px; }
+      nav .nav-phone div { position: absolute; left: 0; right: 0; top: 100%; background: #faf8f5; border-bottom: 1px solid #e4dfd7; box-shadow: 0 18px 34px rgba(15,14,13,.12); padding: 6px 16px 14px; }
+      nav .nav-phone a { display: block; padding: 14px 0; font-size: 16px; font-weight: 500; color: #14120f; text-decoration: none; border-bottom: 1px solid #e4dfd7; }
+      nav .nav-phone a:last-child { border-bottom: 0; }
+    }
+  </style>
+  <style>
+    .certs { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); gap:32px 28px; }
+    .cert { display:flex; flex-direction:column; text-decoration:none; color:#14120f; }
+    .cert__pic { display:block; aspect-ratio:1500/1100; overflow:hidden; background:#fff; border:1px solid #e4dfd7; border-radius:12px; margin-bottom:14px; transition:border-color .2s ease; }
+    .cert__pic img { width:100%; height:100%; object-fit:contain; display:block; }
+    .cert:hover { color:#14120f; }
+    .cert:hover .cert__pic { border-color:#c8863a; }
+    .cert__name { font-size:15.5px; font-weight:600; line-height:1.4; }
+    .cert__by { font-size:13.5px; color:#6b645b; margin-top:3px; }
+    .cert-view { border:0; padding:0; background:transparent; max-width:min(1100px,94vw); max-height:92vh; }
+    .cert-view::backdrop { background:rgba(20,18,15,.86); }
+    .cert-view img { display:block; max-width:100%; max-height:92vh; border-radius:8px; }
+    .cert-view button { position:absolute; top:10px; right:10px; width:44px; height:44px; border:0; border-radius:50%; background:#14120f; color:#faf8f5; font-size:24px; line-height:1; cursor:pointer; }
+    .cert-view button:focus-visible { outline:2px solid #c8863a; outline-offset:2px; }
+  </style>
+  <link rel="stylesheet" href="css/motion.css" />
+  <noscript><style>[data-reveal] { opacity:1 !important; transform:none !important; }</style></noscript>
 </head>
 <body>
 
 
 <a class="ps1" href="#main" style="position:absolute; left:-9999px; top:0; background:#14120f; color:#faf8f5; padding:12px 20px; z-index:2000; border-radius:0 0 8px 0;">Skip to content</a>
 
-<div style="font-family:'DM Sans', system-ui, sans-serif; color:#14120f; background:#faf8f5; line-height:1.6; overflow-x:hidden;">
+<div style="font-family:'DM Sans', system-ui, sans-serif; color:#14120f; background:#faf8f5; line-height:1.6; overflow-x:clip;">
 
   <!-- ─── NAV ─────────────────────────────────────────── -->
   <nav style="position:sticky; top:0; z-index:1000; background:rgba(250,248,245,.92); backdrop-filter:blur(10px); border-bottom:1px solid #e4dfd7;">
@@ -56,11 +99,23 @@
         <li><a class="ps2" href="#work" style="font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; color:#3a3632; text-decoration:none; padding-bottom:4px; border-bottom:1px solid transparent; transition:color .15s,border-color .15s;">Work</a></li>
         <li class="nav-extra"><a class="ps3" href="#about" style="font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; color:#3a3632; text-decoration:none; padding-bottom:4px; border-bottom:1px solid transparent; transition:color .15s,border-color .15s;">About</a></li>
         <li class="nav-extra"><a class="ps4" href="#experience" style="font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; color:#3a3632; text-decoration:none; padding-bottom:4px; border-bottom:1px solid transparent; transition:color .15s,border-color .15s;">Experience</a></li>
+        <li class="nav-extra"><a class="ps4" href="#certificates" style="font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; color:#3a3632; text-decoration:none; padding-bottom:4px; border-bottom:1px solid transparent; transition:color .15s,border-color .15s;">Certificates</a></li>
         <li><a class="ps5" href="Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener" style="font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; color:#3a3632; text-decoration:none; padding-bottom:4px; border-bottom:1px solid transparent; transition:color .15s,border-color .15s;">CV</a></li>
         <li>
           <a class="ps6" href="#contact" style="font-family:'DM Sans',sans-serif; font-size:13px; font-weight:600; letter-spacing:.03em; color:#faf8f5; background:#14120f; padding:10px 20px; border-radius:8px; text-decoration:none; transition:background .2s;">Contact</a>
         </li>
       </ul>
+      <details class="nav-phone">
+        <summary>Menu</summary>
+        <div>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#certificates">Certificates</a>
+          <a href="Damilola_Tolufashe_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </details>
     </div>
   </nav>
 
@@ -78,7 +133,7 @@
           Designing clear digital experiences from complex ideas.
         </h1>
         <p style="font-size:17px; color:#3a3632; line-height:1.7; max-width:480px; margin:0 0 32px;">
-          I'm Damilola Tolufashe. For six years I've designed and built web and mobile products, from research and user flows to the interface and the front-end code that ships it.
+          I'm Damilola Tolufashe. For four years I've designed and built web and mobile products, from research and user flows to the interface and the front-end code that ships it.
         </p>
         <p style="font-family:'DM Mono',monospace; font-size:12px; letter-spacing:.06em; color:#7a736a; display:flex; align-items:center; gap:8px; margin:0 0 36px;">
           <span style="width:7px; height:7px; border-radius:50%; background:#4a8c5c; display:block; flex-shrink:0;"></span>
@@ -89,9 +144,6 @@
             View selected work
             <span class="ps8" style="transition:transform .2s;">→</span>
           </a>
-          <!--<a class="ps9" target="_blank" href="https://docs.google.com/document/d/1pOBMkJTQpLNQu0P_1uFN8iEXVbt094Ix/edit#heading=h.d6dco092w1rh" title="Add résumé PDF" style="display:inline-flex; align-items:center; gap:8px; padding:15px 28px; background:transparent; color:#14120f; border:1.5px solid #14120f; font-size:14px; font-weight:600; border-radius:8px; text-decoration:none; transition:all .2s;">
-            Download résumé
-          </a>-->
 
       <a class="ps9"
    href="Damilola_Tolufashe_CV.pdf" download
@@ -123,7 +175,7 @@
       <p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0;">Case studies from products I designed, and in some cases built, for real companies.</p>
     </div>
 
-    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); gap:32px;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:32px;">
 
       <!-- VHAYE: FEATURED -->
       <div class="work-card-wrap" style="grid-column:1/-1;">
@@ -163,6 +215,24 @@
         <a class="figma-badge" href="https://www.figma.com/design/kd0bwHUUZScGqquo9ym3t9/Portfolio-Compiling?node-id=2122-2" target="_blank" rel="noopener noreferrer" title="Open Fancrest in Figma"><svg width="11" height="16" viewBox="0 0 38 57" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#1abcfe" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0acf83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#ff7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19z"/><path fill="#f24e1e" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#a259ff" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg> Figma</a>
       </div>
 
+      <!-- TOGEDAB -->
+      <div class="work-card-wrap">
+      <a class="ps23" href="https://togedab.vercel.app/" target="_blank" rel="noopener" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease, box-shadow .3s ease, translate .3s ease; display:flex; flex-direction:column; background:#fff; border:1px solid #e4dfd7; border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 2px 10px rgba(15,14,13,.05);">
+        <div style="position:relative; aspect-ratio:16/11; overflow:hidden; background:#13253f;">
+          <img class="ps11" src="img/togedab-cover.jpg" alt="Togedab company website on desktop and mobile" loading="lazy" style="width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .6s ease;" />
+        </div>
+        <div style="padding:26px 26px 30px; display:flex; flex-direction:column; gap:10px; flex:1;">
+          <p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0;">Engineering · Design and build · Client work</p>
+          <h3 style="font-family:'Playfair Display',serif; font-size:20px; font-weight:700; margin:0; color:#14120f;">Togedab</h3>
+          <p style="font-size:14px; color:#3a3632; line-height:1.65; margin:0;">A five-page website for a Lokoja engineering company, structured around filling-station licensing and compliance. Built in HTML, CSS and JavaScript.</p>
+          <p style="font-family:'DM Mono',monospace; font-size:11.5px; color:#7a736a; margin:6px 0 0;">Designer &amp; Front-End Developer · Live</p>
+          <span style="display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:#14120f; margin-top:8px;">
+            Visit live site <span class="ps12" style="transition:transform .2s;">↗</span>
+          </span>
+        </div>
+      </a>
+      </div>
+
       <!-- KOKOPAY & KOKOSEND -->
       <div class="work-card-wrap">
       <a class="ps19" href="kokopay-kokosend/index.html" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease, box-shadow .3s ease, translate .3s ease; display:flex; flex-direction:column; background:#fff; border:1px solid #e4dfd7; border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 2px 10px rgba(15,14,13,.05);">
@@ -186,7 +256,7 @@
       <div class="work-card-wrap">
       <a class="ps13" href="social-commerce/index.html" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease, box-shadow .3s ease, translate .3s ease; display:flex; flex-direction:column; background:#fff; border:1px solid #e4dfd7; border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 2px 10px rgba(15,14,13,.05);">
         <div style="position:relative; aspect-ratio:16/11; overflow:hidden; background:#2b2440;">
-          <img class="ps14" src="https://pub-db93d8d81d4143edada776616c5d081b.r2.dev/scp/Social%20Commerce%20Platform.jpg" alt="Vendor dashboard interface for a social-commerce platform" style="width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .6s ease;" />
+          <img class="ps14" src="social-commerce/img/cover.jpg" loading="lazy" alt="Vendor dashboard and commission settings for a social-commerce platform" style="width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .6s ease;" />
         </div>
         <div style="padding:26px 26px 30px; display:flex; flex-direction:column; gap:10px; flex:1;">
           <p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0;">Social Commerce · Product UX · Client Project</p>
@@ -208,7 +278,7 @@
         <span style="width:24px; height:1px; background:#c8863a; display:block;"></span>
         Other work
       </p>
-      <p style="font-size:15px; color:#3a3632; line-height:1.7; margin:0;">A personal project in progress and a one-day design challenge.</p>
+      <p style="font-size:15px; color:#3a3632; line-height:1.7; margin:0;">A personal project and a one-day design challenge.</p>
     </div>
 
     <div class="other-work" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; max-width:880px;">
@@ -216,15 +286,14 @@
       <!-- TASKMIND -->
       <div class="work-card-wrap">
       <a class="ps16" href="taskmind/index.html" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease, box-shadow .3s ease, translate .3s ease; display:flex; flex-direction:column; background:#fff; border:1px solid #e4dfd7; border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 2px 10px rgba(15,14,13,.05);">
-        <div style="position:relative; aspect-ratio:16/9; overflow:hidden; background:#0d1117; display:flex; align-items:center; justify-content:center;">
-          <img class="ps17" src="https://pub-db93d8d81d4143edada776616c5d081b.r2.dev/Taskmind/taskmind.jpg" alt="Taskmind AI productivity mobile app screen" style="width:auto; height:112%; object-fit:cover; transition:transform .6s ease;" />
-          <span style="position:absolute; top:16px; left:16px; font-family:'DM Mono',monospace; font-size:10px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; background:#faf8f5; color:#14120f; padding:5px 12px; border-radius:4px; border:1px solid #e4dfd7;">In progress</span>
+        <div style="position:relative; aspect-ratio:16/11; overflow:hidden; background:#0d1117;">
+          <img class="ps11" src="taskmind/img/cover.jpg" alt="Taskmind app: three screens showing today's tasks, one unclear task to check, and speaking" loading="lazy" style="width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .6s ease;" />
         </div>
         <div style="padding:20px 22px 24px; display:flex; flex-direction:column; gap:10px; flex:1;">
-          <p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0;">AI Productivity · Mobile Product · Personal Project</p>
+          <p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0;">Mobile app · Personal project</p>
           <h3 style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700; margin:0; color:#14120f;">Taskmind</h3>
-          <p style="font-size:13.5px; color:#3a3632; line-height:1.6; margin:0;">An AI productivity app that converts unstructured voice thoughts into organised tasks, reminders and calendar events.</p>
-          <p style="font-family:'DM Mono',monospace; font-size:11.5px; color:#7a736a; margin:6px 0 0;">Sole Product Designer</p>
+          <p style="font-size:13.5px; color:#3a3632; line-height:1.6; margin:0;">Say what is on your mind and it becomes tasks and reminders. The app only asks about the parts it is unsure of.</p>
+          <p style="font-family:'DM Mono',monospace; font-size:11.5px; color:#7a736a; margin:6px 0 0;">3 interviews · 12 screens · tested with 3 people</p>
           <span style="display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; color:#14120f; margin-top:8px;">
             View case study <span class="ps18" style="transition:transform .2s;">→</span>
           </span>
@@ -236,8 +305,8 @@
       <!-- TAXORA -->
       <div class="work-card-wrap">
       <a class="ps16" href="taxora/index.html" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease, box-shadow .3s ease, translate .3s ease; display:flex; flex-direction:column; background:#fff; border:1px solid #e4dfd7; border-radius:16px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 2px 10px rgba(15,14,13,.05);">
-        <div style="position:relative; aspect-ratio:16/9; overflow:hidden; background:#14120f;">
-          <img class="ps11" src="https://pub-db93d8d81d4143edada776616c5d081b.r2.dev/taxora/Toxora.jpg" alt="Taxora crypto-tax platform desktop interface" loading="lazy" style="width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .6s ease;" />
+        <div style="position:relative; aspect-ratio:16/11; overflow:hidden; background:#231050;">
+          <img class="ps11" src="taxora/img/cover.jpg" alt="Taxora crypto-tax platform desktop interface" loading="lazy" style="width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .6s ease;" />
         </div>
         <div style="padding:20px 22px 24px; display:flex; flex-direction:column; gap:10px; flex:1;">
           <p style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.1em; text-transform:uppercase; color:#7a736a; margin:0;">Fintech · Website design · Design challenge</p>
@@ -269,8 +338,8 @@
           About
         </p>
         <h2 style="font-family:'Playfair Display',serif; font-size:clamp(26px,3vw,36px); font-weight:700; line-height:1.2; margin:0 0 20px; color:#14120f;">I learned to build before I learned to design.</h2>
-        <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0 0 16px;">I started in 2020 as a freelance front-end developer, building websites in HTML, CSS and JavaScript while studying Microbiology at Obafemi Awolowo University. Turning other people's designs into working pages made me curious about the decisions behind them.</p>
-        <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0 0 16px;">By 2022 I was designing products myself, starting with a mobile app, website and admin dashboard for one client. Since then I have designed salon software, fintech and lending websites, and e-commerce, and I still build: Fancrest and <a href="https://togedab.vercel.app/" target="_blank" rel="noopener" style="color:#14120f; text-decoration:underline; text-decoration-color:#c8863a; text-underline-offset:3px;">Togedab</a> are sites I designed and shipped myself.</p>
+        <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0 0 16px;">I started in 2022 as a freelance front-end developer, building websites in HTML, CSS and JavaScript while studying Microbiology at Obafemi Awolowo University. Turning other people's designs into working pages made me curious about the decisions behind them.</p>
+        <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0 0 16px;">That year I also designed a mobile app, website and admin dashboard for one client. Since then I have designed salon software, fintech and lending websites, and e-commerce, and I still build: Fancrest and <a href="https://togedab.vercel.app/" target="_blank" rel="noopener" style="color:#14120f; text-decoration:underline; text-decoration-color:#c8863a; text-underline-offset:3px;">Togedab</a> are sites I designed and shipped myself.</p>
         <p style="font-size:15.5px; color:#3a3632; line-height:1.8; margin:0 0 28px;">Knowing how things get built changes how I design. I hand over screens developers can actually implement, and my science background keeps me asking for evidence before I decide.</p>
        <!-- <a class="ps26" href="#" style="display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#14120f; text-decoration:none; border-bottom:1.5px solid #c8863a; padding-bottom:3px;">
           More about me → -->
@@ -355,10 +424,10 @@
         <div data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; padding-bottom:28px; border-bottom:1px solid rgba(255,255,255,.12);">
           <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:8px;">
             <h3 style="font-family:'Playfair Display',serif; font-size:21px; font-weight:700; margin:0; color:#faf8f5;">Product Designer</h3>
-            <span style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5);">Jun 2026 – Present</span>
+            <span style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5);">Sep 2026 – Oct 2026</span>
           </div>
           <p style="font-size:13.5px; color:#f5c97a; margin:0 0 14px;">Soma Concepts</p>
-          <p style="font-size:14.5px; color:rgba(250,248,245,.7); line-height:1.75; margin:0;">Redesigning the Airgo app's flows, hierarchy and interface, and designing the e-commerce website for Sidi and Sons.</p>
+          <p style="font-size:14.5px; color:rgba(250,248,245,.7); line-height:1.75; margin:0;">Redesigned the Airgo app's flows, hierarchy and interface, and designed the e-commerce website for Sidi and Sons.</p>
         </div>
         <div data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; padding-bottom:28px; border-bottom:1px solid rgba(255,255,255,.12);">
           <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:8px;">
@@ -371,7 +440,7 @@
         <div data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; padding-bottom:28px; border-bottom:1px solid rgba(255,255,255,.12);">
           <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:8px;">
             <h3 style="font-family:'Playfair Display',serif; font-size:21px; font-weight:700; margin:0; color:#faf8f5;">Product Designer &amp; Front-End Developer</h3>
-            <span style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5);">May 2026 – Jul 2026</span>
+            <span style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5);">May 2026 – Aug 2026</span>
           </div>
           <p style="font-size:13.5px; color:#f5c97a; margin:0 0 14px;">Fancrest Investment Limited</p>
           <p style="font-size:14.5px; color:rgba(250,248,245,.7); line-height:1.75; margin:0;">Designed and built the company's five-page lending website, including a WhatsApp loan-enquiry journey. Also supported the HR function.</p>
@@ -403,7 +472,7 @@
         <div data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; padding-bottom:28px; border-bottom:1px solid rgba(255,255,255,.12);">
           <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:8px;">
             <h3 style="font-family:'Playfair Display',serif; font-size:21px; font-weight:700; margin:0; color:#faf8f5;">Freelance Product Designer &amp; Front-End Developer</h3>
-            <span style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5);">2020 – 2024</span>
+            <span style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5);">2022 – 2024</span>
           </div>
           <p style="font-size:13.5px; color:#f5c97a; margin:0 0 14px;">Self-employed</p>
           <p style="font-size:14.5px; color:rgba(250,248,245,.7); line-height:1.75; margin:0;">Built client websites in HTML, CSS and JavaScript, and designed a client's mobile app, website and admin dashboard in 2022.</p>
@@ -413,8 +482,8 @@
       <p data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; font-family:'DM Mono',monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:rgba(250,248,245,.5); margin:0 0 14px;">Design programmes</p>
       <div data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; display:flex; gap:clamp(24px,4vw,48px); flex-wrap:wrap; margin-bottom:36px;">
         <div>
-          <p style="font-size:14px; color:#faf8f5; margin:0 0 4px; font-weight:600;">HNG Internship, Product Designer</p>
-          <p style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5); margin:0;">Oct 2025 – Dec 2025</p>
+          <p style="font-size:14px; color:#faf8f5; margin:0 0 4px; font-weight:600;">HNG Internship, Product Design intern</p>
+          <p style="font-family:'DM Mono',monospace; font-size:11.5px; color:rgba(250,248,245,.5); margin:0;">2025</p>
         </div>
         <div>
           <p style="font-size:14px; color:#faf8f5; margin:0 0 4px; font-weight:600;">Dev &amp; Design, Product Designer</p>
@@ -471,19 +540,53 @@
           <h3 style="font-family:'Playfair Display',serif; font-size:19px; font-weight:700; margin:0 0 6px; color:#14120f;">B.Sc. Microbiology</h3>
           <p style="font-size:14px; color:#3a3632; margin:0;">Obafemi Awolowo University · 2017–2023</p>
         </div>
-        <div data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;">
-          <p style="font-family:'DM Mono',monospace; font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:#7a736a; margin:0 0 10px;">Selected learning</p>
-          <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px;">
-            <li style="font-size:14px; color:#3a3632; display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid #e4dfd7; padding-bottom:9px;"><span>Figma UI/UX Design (Advanced)</span><span style="color:#7a736a; white-space:nowrap;">Udemy, 2026</span></li>
-            <li style="font-size:14px; color:#3a3632; display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid #e4dfd7; padding-bottom:9px;"><span>Gateway Program, UI/UX Design</span><span style="color:#7a736a; white-space:nowrap;">CcHub &amp; Mastercard Foundation, 2026</span></li>
-            <li style="font-size:14px; color:#3a3632; display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid #e4dfd7; padding-bottom:9px;"><span>Product Designer</span><span style="color:#7a736a; white-space:nowrap;">HNG Internship, 2025</span></li>
-            <li style="font-size:14px; color:#3a3632; display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid #e4dfd7; padding-bottom:9px;"><span>UI &amp; UX Design</span><span style="color:#7a736a; white-space:nowrap;">Dev &amp; Design, 2025</span></li>
-            <li style="font-size:14px; color:#3a3632; display:flex; justify-content:space-between; gap:12px;"><span>Framer</span><span style="color:#7a736a; white-space:nowrap;">Skillshare, 2025</span></li>
-          </ul>
-        </div>
       </div>
     </div>
   </section>
+
+  <!-- ─── CERTIFICATES ───────────────────────────────────── -->
+  <section id="certificates" style="max-width:1360px; margin:0 auto; padding:clamp(56px,8vw,96px) clamp(20px,4vw,48px);">
+      <h2 style="font-family:'Playfair Display',serif; font-size:clamp(28px,3.2vw,40px); font-weight:700; margin:0 0 12px; color:#14120f;">Certificates</h2>
+      <p style="font-size:15.5px; color:#3a3632; line-height:1.7; margin:0 0 clamp(28px,4vw,40px); max-width:60ch;">Design and front-end courses I have finished. Select one to see the certificate.</p>
+      <div class="certs">
+        <a class="cert" href="img/certificates/jhu-html-css-js.jpg" data-title="HTML, CSS and JavaScript for Web Developers">
+          <span class="cert__pic"><img src="img/certificates/jhu-html-css-js.jpg" width="1500" height="1159" alt="Certificate: HTML, CSS and JavaScript for Web Developers, Johns Hopkins University on Coursera, 2022" loading="lazy" decoding="async" /></span>
+          <span class="cert__name">HTML, CSS and JavaScript for Web Developers</span>
+          <span class="cert__by">Johns Hopkins University on Coursera, 2022</span>
+        </a>
+        <a class="cert" href="img/certificates/google-ux.jpg" data-title="Foundations of User Experience Design">
+          <span class="cert__pic"><img src="img/certificates/google-ux.jpg" width="1500" height="1159" alt="Certificate: Foundations of User Experience Design, Google on Coursera, 2023" loading="lazy" decoding="async" /></span>
+          <span class="cert__name">Foundations of User Experience Design</span>
+          <span class="cert__by">Google on Coursera, 2023</span>
+        </a>
+        <a class="cert" href="img/certificates/udacity.jpg" data-title="Intro to Programming Nanodegree">
+          <span class="cert__pic"><img src="img/certificates/udacity.jpg" width="1500" height="1159" alt="Certificate: Intro to Programming Nanodegree, Udacity, 2023" loading="lazy" decoding="async" /></span>
+          <span class="cert__name">Intro to Programming Nanodegree</span>
+          <span class="cert__by">Udacity, 2023</span>
+        </a>
+        <a class="cert" href="img/certificates/dev-and-design.jpg" data-title="UI and UX Design">
+          <span class="cert__pic"><img src="img/certificates/dev-and-design.jpg" width="1500" height="1159" alt="Certificate: UI and UX Design, Dev &amp; Design, 2025" loading="lazy" decoding="async" /></span>
+          <span class="cert__name">UI and UX Design</span>
+          <span class="cert__by">Dev &amp; Design, 2025</span>
+        </a>
+        <a class="cert" href="img/certificates/hng.jpg" data-title="HNG Internship 13, Product Design">
+          <span class="cert__pic"><img src="img/certificates/hng.jpg" width="1123" height="794" alt="Certificate: HNG Internship 13, Product Design, HNG, 2025" loading="lazy" decoding="async" /></span>
+          <span class="cert__name">HNG Internship 13, Product Design</span>
+          <span class="cert__by">HNG, 2025</span>
+        </a>
+        <a class="cert" href="img/certificates/ucdavis-javascript.jpg" data-title="JavaScript Basics">
+          <span class="cert__pic"><img src="img/certificates/ucdavis-javascript.jpg" width="1500" height="1159" alt="Certificate: JavaScript Basics, University of California, Davis on Coursera, 2022" loading="lazy" decoding="async" /></span>
+          <span class="cert__name">JavaScript Basics</span>
+          <span class="cert__by">University of California, Davis on Coursera, 2022</span>
+        </a>
+      </div>
+      <p style="font-size:14.5px; color:#3a3632; line-height:1.8; margin:28px 0 0; max-width:75ch;">Also completed: Figma UI/UX Design, Advanced (Udemy, 2026), Gateway Program in UI/UX Design (CcHub &amp; Mastercard Foundation, 2026), and Portfolio Design with Figma and Framer (Skillshare, 2026).</p>
+  </section>
+
+  <dialog class="cert-view" aria-label="Certificate">
+    <button type="button" aria-label="Close">&times;</button>
+    <img alt="" />
+  </dialog>
 
   <!-- ─── CONTACT CTA ────────────────────────────────────── -->
   <section id="contact" style="background:#14120f; color:#faf8f5;">
@@ -529,5 +632,44 @@
 
 
   <script src="js/main.js"></script>
+<script>
+(function () {
+  var menu = document.querySelector('.nav-phone');
+  if (!menu) return;
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu.open = false; });
+})();
+</script>
+<script>
+(function () {
+  var view = document.querySelector('.cert-view');
+  if (view && view.showModal) {
+    var pic = view.querySelector('img');
+    document.querySelectorAll('.cert').forEach(function (c) {
+      c.addEventListener('click', function (e) {
+        e.preventDefault();
+        pic.src = c.getAttribute('href');
+        pic.alt = c.querySelector('img').alt;
+        view.showModal();
+      });
+    });
+    view.querySelector('button').addEventListener('click', function () { view.close(); });
+    view.addEventListener('click', function (e) { if (e.target === view) view.close(); });
+  }
+  if ('IntersectionObserver' in window) {
+    var links = document.querySelectorAll('nav ul a[href^="#"]');
+    var spy = new IntersectionObserver(function (es) {
+      es.forEach(function (x) {
+        links.forEach(function (l) {
+          if (l.getAttribute('href') === '#' + x.target.id && x.target.id !== 'contact') l.classList.toggle('is-current', x.isIntersecting);
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('section[id]').forEach(function (x) { spy.observe(x); });
+  }
+})();
+</script>
+<script src="js/motion.js"></script>
 </body>
 </html>
